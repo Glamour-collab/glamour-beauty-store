@@ -471,8 +471,19 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
     const defaultPhone = "972567938099";
 
     window.addEventListener('DOMContentLoaded', () => {
+        const defaultEventPayload = {
+            content_type: 'product',
+            content_id: 'glamour_beauty_wa',
+            contents: [
+                {
+                    content_id: 'glamour_beauty_wa',
+                    content_type: 'product'
+                }
+            ]
+        };
+
         if (window.ttq) {
-            ttq.track('ViewContent');
+            ttq.track('ViewContent', defaultEventPayload);
         }
 
         // قراءة كود المسوق من الرابط وتحويله لأحرف صغيرة (مثلاً: ?ref=as أو ?ref=AS)
@@ -511,8 +522,11 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 
         function handleWhatsAppClick() {
             if (window.ttq) {
-                ttq.track('InitiateCheckout');
-                ttq.track('Contact');
+                ttq.track('InitiateCheckout', defaultEventPayload);
+                ttq.track('Contact', {
+                    content_type: 'product',
+                    content_id: 'glamour_beauty_wa'
+                });
             }
         }
 
