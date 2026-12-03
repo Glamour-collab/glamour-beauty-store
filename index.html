@@ -1,1 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="تواصل معنا مباشرة عبر واتساب للاستفسار وطلب التفاصيل.">
+  <title>Glamour Beauty | تواصل معنا</title>
 
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101014;
+      --surface: #19191f;
+      --surface-2: #222229;
+      --text: #f7f5f2;
+      --muted: #aaa6a1;
+      --gold: #d8b878;
+      --gold-light: #f0d8a6;
+      --green: #25D366;
+      --border: rgba(216,184,120,.22);
+    }
+
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: var(--bg); }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: max(18px, env(safe-area-inset-top)) 16px max(18px, env(safe-area-inset-bottom));
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(216,184,120,.11), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 430px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 30px;
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .7px;
+    }
+
+    .brand-mark {
+      width: 31px;
+      height: 31px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 9px;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--gold-light);
+      background: rgba(216,184,120,.06);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 auto 12px;
+      max-width: 360px;
+      font-size: clamp(27px, 7vw, 34px);
+      line-height: 1.45;
+      font-weight: 800;
+      letter-spacing: -.6px;
+    }
+
+    .intro {
+      max-width: 340px;
+      margin: 0 auto 25px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .actions {
+      display: grid;
+      gap: 10px;
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .button {
+      min-height: 52px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 11px 15px;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      transition: transform .15s ease, filter .15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .button:active { transform: scale(.985); }
+
+    .button-primary {
+      color: #ffffff;
+      background: #25D366;
+      box-shadow: 0 8px 25px rgba(37,211,102,.20);
+    }
+
+    .button-secondary {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+
+    .wa-icon {
+      width: 20px;
+      height: 20px;
+      flex: 0 0 20px;
+    }
+
+    .trust {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px 17px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .trust span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    footer {
+      margin-top: 35px;
+      color: #77737a;
+      font-size: 10px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+
+    <div class="brand" aria-label="Glamour Beauty">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <span id="brandName">اسم المتجر</span>
+    </div>
+
+    <div class="eyebrow">نحن هنا لمساعدتك</div>
+
+    <h1>خلّينا نساعدك تختار الأنسب</h1>
+
+    <p class="intro">
+      للاستفسار عن التفاصيل أو تقديم طلبك، تواصل معنا مباشرة عبر واتساب.
+      فريقنا جاهز للرد عليك.
+    </p>
+
+    <div class="actions">
+
+      <!-- الزر الأول: رسالة الترحيب -->
+      <a class="button button-primary" id="whatsappPrimary" href="#" rel="noopener">
+        <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6-3.5-8.3ZM12.1 21.6h-.1a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.9 1 1-3.8-.3-.4a9.8 9.8 0 1 1 8.7 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/>
+        </svg>
+        تواصل معنا عبر واتساب
+      </a>
+
+      <!-- الزر الثاني: رسالة الاستفسار -->
+      <a class="button button-secondary" id="whatsappSecondary" href="#" rel="noopener">
+        <svg class="wa-icon" viewBox="0 0 24 24" fill="#20c76a" aria-hidden="true">
+          <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6-3.5-8.3ZM12.1 21.6h-.1a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.9 1 1-3.8-.3-.4a9.8 9.8 0 1 1 8.7 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/>
+        </svg>
+        اطلب الآن واستفسر عن التفاصيل
+      </a>
+
+    </div>
+
+    <div class="trust" aria-label="مميزات التواصل">
+      <span><i class="dot"></i> رد مباشر</span>
+      <span><i class="dot"></i> تواصل سهل وسريع</span>
+      <span><i class="dot"></i> خدمة العملاء</span>
+    </div>
+
+    <footer>
+      © <span id="year"></span>
+      <span id="footerBrand">اسم المتجر</span>
+      — جميع الحقوق محفوظة
+    </footer>
+
+  </main>
+
+  <script>
+    /* Glamour Beauty — WhatsApp routing and TikTok Pixel */
+
+    const TIKTOK_PIXEL_ID = "DAOL1OBC77U5LL2S3560";
+    const DEFAULT_WHATSAPP_NUMBER = "972567938099";
+
+    /* أرقام المسوقين */
+    const MARKETERS = {
+      as: "972567845326", // أسماء
+      so: "970567031881", // سوما
+      de: "972567341418"  // ضياء
+    };
+
+    /* قراءة كود المسوق من الرابط */
+    const params = new URLSearchParams(window.location.search);
+    const marketerCode = (params.get("ref") || "").trim().toLowerCase();
+    const whatsappNumber = MARKETERS[marketerCode] || DEFAULT_WHATSAPP_NUMBER;
+
+    /* رسائل واتساب */
+    const MESSAGE_INQUIRY = "مرحباً Glamour Beauty، لدي استفسار بخصوص منتجاتكم، أرجو تزويدي بالتفاصيل. شكراً لكم 🌸";
+    const MESSAGE_ORDER = "مرحبًا، شاهدت إعلانكم على TikTok وأود معرفة المزيد.";
+
+    /* اسم المتجر */
+    const brand = "Glamour Beauty";
+    document.getElementById("brandName").textContent = brand;
+    document.getElementById("footerBrand").textContent = brand;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* إنشاء روابط واتساب */
+    function whatsappUrl(message) {
+      return "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+    }
+
+    const primary = document.getElementById("whatsappPrimary");
+    const secondary = document.getElementById("whatsappSecondary");
+
+    /* الزر الأول = رسالة الترحيب */
+    primary.href = whatsappUrl(MESSAGE_ORDER);
+
+    /* الزر الثاني = رسالة الاستفسار */
+    secondary.href = whatsappUrl(MESSAGE_INQUIRY);
+
+    /* إنشاء معرف فريد للزائر وتشفيره بصيغة SHA-256 */
+    function getOrCreateVisitorId() {
+      const storageKey = "gb_visitor_uid";
+      let uid = "";
+      try {
+        uid = localStorage.getItem(storageKey) || "";
+        if (!uid) {
+          uid = (window.crypto && crypto.randomUUID)
+            ? crypto.randomUUID()
+            : ("gb_" + Date.now() + "_" + Math.random().toString(36).slice(2, 11));
+          localStorage.setItem(storageKey, uid);
+        }
+      } catch (e) {
+        uid = "gb_" + Date.now() + "_" + Math.random().toString(36).slice(2, 11);
+      }
+      return uid.trim().toLowerCase();
+    }
+
+    async function sha256Hex(str) {
+      if (window.crypto && window.crypto.subtle) {
+        const msgBuffer = new TextEncoder().encode(str);
+        const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
+        const hashArray = Array.from(new Uint8Array(hashBuffer));
+        return hashArray.map(function (b) {
+          return b.toString(16).padStart(2, "0");
+        }).join("");
+      }
+      return "";
+    }
+
+    /* تحميل TikTok Pixel مرة واحدة */
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+      var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+      ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+      ttq.load('DAOL1OBC77U5LL2S3560');
+    }(window, document, 'ttq');
+
+    /* ربط معرف الزائر المشفر وإرسال PageView */
+    const rawVisitorId = getOrCreateVisitorId();
+    const hashedVisitorIdPromise = sha256Hex(rawVisitorId);
+
+    hashedVisitorIdPromise.then(function (hashedId) {
+      if (window.ttq) {
+        if (hashedId && typeof window.ttq.identify === "function") {
+          window.ttq.identify({
+            external_id: hashedId
+          });
+        }
+        if (typeof window.ttq.page === "function") {
+          window.ttq.page();
+        }
+      }
+    });
+
+    /* تسجيل Contact عند الضغط على الزر */
+    function trackContact(buttonName) {
+      if (window.ttq && typeof window.ttq.track === "function") {
+        window.ttq.track("Contact", {
+          content_id: "whatsapp_lead",
+          content_type: "product",
+          content_name: buttonName,
+          marketer_code: marketerCode || "direct"
+        });
+      }
+    }
+
+    /* ضمان وصول الإشارة قبل الانتقال لواتساب */
+    function handleWhatsAppClick(e, url, buttonName) {
+      e.preventDefault();
+      trackContact(buttonName);
+      setTimeout(function () {
+        window.location.href = url;
+      }, 250);
+    }
+
+    primary.addEventListener("click", function (e) {
+      handleWhatsAppClick(e, primary.href, "WhatsApp Order");
+    });
+
+    secondary.addEventListener("click", function (e) {
+      handleWhatsAppClick(e, secondary.href, "WhatsApp Inquiry");
+    });
+
+  </script>
+</body>
+</html>
